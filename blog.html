@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+</head>
+<style>
+    /*nav section start*/
+body{
+    margin: 10px;
+    padding: 0px;
+}
+.navbar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    font-size: 24px;
+    color: black;
+}
+.jadoo{
+    font-family: "Lobster", sans-serif;
+    font-weight: bolder;
+    color:  rgb(239, 165, 6);
+    text-decoration-line: underline;
+    text-decoration-color:  rgb(239, 165, 6);
+    text-decoration-thickness: 4px;
+    font-family: "Lobster", sans-serif;
+}
+.jadoo:hover{
+    font-size: 32px;
+    color:  rgb(239, 165, 6);
+    font-weight: bolder;
+}
+.navbar:hover{
+    font-size: 32px;
+    color: brown;
+    font-weight: bolder;
+    cursor: pointer;
+}
+li{
+    list-style-type: none;
+}
+button{
+    font-family: "Lobster", sans-serif; 
+    background-color: rgb(239, 165, 6);
+    color: white;
+    font-size: 24px;
+    border-radius: 20px;
+    border: 2px solid black;  
+}
+button:hover{
+        background-color: yellow;
+        color: black;
+        font-size: 32px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+a{
+    color: black;
+}
+a:hover{
+    color: brown;
+}
+/*nav section end*/
+/*herosection start*/
+.circleimg{
+    margin: 25px;
+    display: flex;
+    flex-direction: row;
+    background-color: #fafafa;
+    box-shadow: 0px 0px 4px 4px black;
+    border-radius: 16px;
+    border: 2px solid black;   
+    padding: 20px;
+    justify-content: space-around;
+}
+h4{
+    font-family: "Lobster", sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    margin-left: 30px;
+}
+h4:hover{
+    font-size: 26px;
+    font-weight: bolder;
+    color: rgb(239, 165, 6);
+    text-decoration-line: underline;
+    text-decoration-color:  rgb(239, 165, 6);
+    text-decoration-thickness: 3px;
+    cursor: pointer;
+}
+/*herosection end*/
+/* drink section start*/
+h2{
+    font-family: "Lobster", sans-serif;
+    text-align: center;
+   font-size: 32px;
+   font-weight: bold;
+}
+h2:hover{
+    font-size: 36px;
+    cursor: pointer;
+    color: rgb(239, 165, 6);
+}
+.drink1{
+    background-color: rgb(251, 218, 214);
+    height: 310px;
+    width: 20%;
+    box-shadow: 0px 0px 6px 6px deeppink;
+    border-radius: 20px;
+    float: left;
+    margin: 30px;
+}
+img{
+    padding: 8px;
+    height: 180px;
+    width: 94%;
+}
+h3{
+  font-family: "Lobster", sans-serif;  
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+}
+h3:hover{
+    cursor: pointer;
+    font-weight: 26px;
+    font-weight: bolder;
+    color: red;
+    font-size: 24px;
+    
+}
+i{
+    font-size: 20px;
+}
+i:hover{
+    cursor: pointer;
+    font-size: 24px;
+   
+}
+h1{
+    font-family: "Lobster", sans-serif;
+    text-align: center;
+}
+h1:hover{
+    color: rgb(239, 165, 6);
+    font-weight: bold;
+    font-size: 36px;
+    cursor: pointer;
+    text-decoration-line: underline;
+    text-decoration-color: rgb(239, 165, 6);
+}
+/* drink section end*/
+/* dessert section start*/
+.sweet1{
+    background-color:mintcream;
+    height: 310px;
+    width: 20%;
+    box-shadow: 0px 0px 6px 6px red;
+    float: left;
+    margin: 30px;
+    border-radius: 20px;
+}
+/* dessert section end*/
+/* breakfast section start*/
+.breakfast1{
+    background-color: powderblue;
+    height: 310px;
+    width: 20%;
+    box-shadow: 0px 0px 6px 6px blue;
+    float: left;
+    margin: 30px;
+    border-radius: 20px;
+}
+/* breakfast section end*/
+/*contact section start*/
+input[type=search]{
+   text-align: center;
+   margin-left: 32%;
+   font-size: 32px;
+   font-weight: bolder;
+   border: 2px solid black;
+   border-radius: 10px;
+   background-image: url("./images/search icon.png");
+   background-repeat: no-repeat;
+   background-position: 10px 10px;
+   background-size: 30px;
+   padding: 10px 10px 10px 35px;
+}
+.btncontact{
+    margin: 20px;
+    text-align: center;
+    background-color: white;
+    color: black;
+    font-size: 26px;
+    font-weight: bolder;
+    margin-left: 45%;
+    box-shadow: 0px 0px 5px 5px black;
+}
+/*contact section end*/
+/*footer section start*/
+footer{
+    padding: 2px;
+    background-color: black;
+    width: auto;
+    height: 370px;
+}
+a{
+    color: brown;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+}
+a:hover{
+    color:  rgb(239, 165, 6);
+
+    font-weight: bold;
+    cursor: pointer;
+}
+address{
+    color: white;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+}
+address:hover{
+    color: brown;
+    font-weight: bold;
+    cursor: pointer;
+}
+h5{
+    font-family: "Lobster", sans-serif;
+    font-size: 32px;
+    color: rgb(239, 165, 6);
+}
+h5:hover{
+    cursor: pointer;
+    color: brown;
+    font-size: 36px;
+    font-weight: bold;
+}
+/*footer section end*/
+
+
+</style>
+<body>
+    <!-- Navbar section start -->
+     <div class="navbar">
+        <li class="jadoo">Food Point</li>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="Blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="About.html">About us</a></li>
+        <li><button>Order</button></li>
+     </div>
+<!-- Navbar section end -->
+  <!-- hero section start -->
+    <div class="circleimg">
+    
+  
+    <!-- circle img 2 -->
+    <div class="img1">
+        <img src="./images/summer drink.jpeg" alt="img2" style="margin:5px; padding:0px; border-radius: 40% / 40%; height:250px; width:85%; border:4px solid black; box-shadow: 0px 0px 6px 6px  yellow;">
+        <h4>Summer Drinks Idea</h4>
+    </div>
+    <!-- circle img 3 -->
+    <div class="img1">
+        <img src="./images/sweet idea.avif" alt="img3" style="margin:5px; padding:0px; border-radius: 40% / 40%; height:250px; width:85%; border:4px solid black; box-shadow: 0px 0px 6px 6px yellow">
+        <h4>Sweet Dish Ideas</h4>
+    </div>
+     <!-- circle img 4 -->
+    <div class="img1">
+        <img src="./images/breakfast.jpeg" alt="img4" style="margin:5px; padding:0px; border-radius: 40% / 40%; height:250px; width:85%; border:4px solid black; box-shadow: 0px 0px 6px 6px yellow;">
+        <h4>BreakFast Ideas</h4>
+    </div></div><br>
+ <!-- hero section end -->
+  <!-- summer drinks ideas -->
+   <h1>Summer Drinks Ideas</h1>
+   <div class="drinks">
+    <!-- drink1 -->
+    <div class="drink1">
+        <span>
+        <img src="./images/drink1 pic.webp" alt="drink1"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Fresh Strawberry Lemonade</h3>
+    </div>
+    <!-- drink2 -->
+    <div class="drink1">
+        <span>
+        <img src="./images/drink2 pic.avif" alt="drink2"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Mint Lemonade</h3>
+    </div>
+<!-- drink3 -->
+    <div class="drink1">
+        <span>
+        <img src="./images/drink3 pic.jpeg" alt="drink3"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Falsa Fizz</h3>
+    </div>
+    <!-- drink4 -->
+    <div class="drink1">
+        <span>
+        <img src="./images/drink4 pic.jpeg" alt="drink4"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Pomegranated And Orange Cocktail </h3>
+    </div>
+     <!-- drink5 -->
+    <div class="drink1">
+        <span>
+        <img src="./images/drink5.jpeg" alt="drink5"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Orange Mocktail</h3>
+    </div>
+    <!-- drink6 -->
+    <div class="drink1">
+        <span>
+        <img src="./images/drink6 pic.jpg" alt="drink6"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Mango Mocktail</h3>
+    </div>
+     <!-- drink7 -->
+    <div class="drink1">
+        <span>
+        <img src="./images/drink7 pic.png" alt="drink7"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Apple Juice</h3>
+    </div>
+     <!-- drink8 -->
+    <div class="drink1">
+        <span>
+        <img src="./images/drink8 pic.jpg" alt="drink8"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Summer Special Cocktail</h3>
+    </div></div></div>
+    <!-- dessert section start -->
+     <h1>Dessert Ideas</h1>
+    <div class="sweet">
+    <!-- sweet1 -->
+    <div class="sweet1">
+        <span>
+        <img src="./images/sweet1 pic.jpg" alt="sweet1"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Soft Gulab Jamun</h3>
+    </div>
+    <!-- sweet2 -->
+    <div class="sweet1">
+        <span>
+        <img src="./images/sweet idea.avif" alt="sweet2"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Creamy Donuts</h3>
+    </div>
+     <!-- sweet3 -->
+    <div class="sweet1">
+        <span>
+        <img src="./images/sweet3 pic.jpg" alt="sweet3"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Strawberry Cake</h3>
+    </div>
+    <!-- sweet4 -->
+    <div class="sweet1">
+        <span>
+        <img src="./images/sweet4 pic.jpg" alt="sweet4"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Vanilla Custard</h3>
+    </div>
+    <!-- sweet5 -->
+    <div class="sweet1">
+        <span>
+        <img src="./images/sweet5 pic.jpg" alt="sweet5"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Cheese Cake</h3>
+    </div>
+    <!-- sweet6 -->
+    <div class="sweet1">
+        <span>
+        <img src="./images/sweet6 pic.jpg" alt="sweet6"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Melted Chocolate</h3>
+    </div>
+     <!-- sweet7 -->
+    <div class="sweet1">
+        <span>
+        <img src="./images/sweet7 pic.jpg" alt="sweet7"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Chocolate Pancakes</h3>
+    </div>
+    <!-- sweet8 -->
+    <div class="sweet1">
+        <span>
+        <img src="./images/sweet8 pic.jpg" alt="sweet8"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Special Turkish Baklava</h3>
+    </div>
+    <!-- dessert section end -->
+     <!-- breakfast section start -->
+      <h1>BreakFast Ideas</h1>
+      <div class="breakfast">
+    <!-- breakfast1 -->
+    <div class="breakfast1">
+        <span>
+        <img src="./images/b.fast1 pic.jpg" alt="bfast1"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Avacado Eggs Toast</h3>
+    </div>
+    <!-- breakfast2 -->
+     <div class="breakfast1">
+     <span>
+        <img src="./images/b.fast2 pic.jpg" alt="bfast2"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Cheesy Grilled Sandwich</h3>
+    </div>
+     <!-- breakfast3 -->
+      <div class="breakfast1">
+     <span>
+        <img src="./images/b.fast3 pic.jpeg" alt="bfast3"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Halwa Puri</h3>
+    </div>
+      <!-- breakfast4 -->
+      <div class="breakfast1">
+     <span>
+        <img src="./images/b.fast4 pic.jpg" alt="bfast4"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Lacha Paratha</h3>
+    </div>
+     <!-- breakfast5 -->
+      <div class="breakfast1">
+     <span>
+        <img src="./images/b.fast5 pic.webp" alt="bfast5"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Tandori Special Chaii</h3>
+    </div>
+     <!-- breakfast6 -->
+      <div class="breakfast1">
+     <span>
+        <img src="./images/b.fast6 pic.jpeg" alt="bfast6"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Grilled Chocolate Sandwich</h3>
+    </div>
+     <!-- breakfast7 -->
+      <div class="breakfast1">
+     <span>
+        <img src="./images/sweet7 pic.jpg" alt="bfast7"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Strawberry And Chocolate Pancake</h3>
+    </div>
+    <!-- breakfast8 -->
+      <div class="breakfast1">
+     <span>
+        <img src="./images/b.fast8 pic.jpg" alt="bfast8"> 
+        <i class="fa-solid fa-heart" style="color: black"></i></span>
+        <h3>Kashmiri Pink Tea</h3>
+    </div>
+    <!-- breakfast end -->
+     <!-- contct section start -->
+    <div class="contact">
+        <h2>Find More Recipes</h2>
+        <form>
+      <input type="search" placeholder="I a'm craving...">   
+       </form>
+        <button class="btncontact">Searching</button>
+    </div>
+ <!-- contact section end -->
+  <!-- footer start -->
+          <footer>
+            <center>
+                <h5>FOOD POINT</h5>
+           <i class="fa-brands fa-facebook" style="color: blue;"></i>
+           <i class="fa-brands fa-youtube" style="color: #ed1202;"></i>
+           <i class="fa-brands fa-whatsapp" style="color: green;"></i>
+           <i class="fa-brands fa-instagram" style="color: rgb(233, 69, 173);"></i>
+           </center><br>
+           <div class="links">
+              <a href="home.html">Home</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact us</a>
+            <a href="about.html">About Us</a>
+           </div><br>
+           <address>FoodPoint1770514@gmail.com</address>
+          </footer>
+<!-- footer end -->
+</body>
+</html>
